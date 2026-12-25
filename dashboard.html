@@ -94,7 +94,7 @@
                 all = out.submissions || [];
                 renderTabs();
                 renderTable();
-                $('boardMsg').textContent = all.length + ' total submission(s). Newest first.';
+                $('boardMsg').textContent = [all.length + ' total submission(s). Newest first.', ...(out.warnings || [])].join(' ');
             } catch (err) {
                 $('gateMsg').textContent = err.message;
                 $('gateMsg').classList.remove('hidden');

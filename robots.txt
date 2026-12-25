@@ -1,13 +1,12 @@
 # Robots.txt for Himeros Pharma
-# Replace the domain below with your actual production domain
 
 User-agent: *
 Allow: /
 
 # Sitemap location
-Sitemap: https://himerospharma.in/sitemap.xml
+Sitemap: https://www.himerospharma.in/sitemap.xml
 
 # Disallow admin/dashboard/private areas
-Disallow: /dashboard.html
-Disallow: /career-apply.html
-Disallow: /product-enquiry.html
+Disallow: /dashboard
+Disallow: /career-apply
+Disallow: /product-enquiry

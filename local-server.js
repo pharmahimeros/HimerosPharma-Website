@@ -1,8 +1,8 @@
 // Local development server — full site + working dashboard API on localhost.
-// Mirrors the Vercel functions in api/ so the dashboard works locally.
+// Runs the Vercel functions in api/ so the dashboard works locally.
 //
 // One-time: add these two lines to .env.local (values from your Vercel dashboard):
-//   BLOB_READ_WRITE_TOKEN=...   (Blob store page → "Environment Variables")
+//   PRIVATE_BLOB_READ_WRITE_TOKEN=...   (private Blob store, see docs/FORMS_SETUP.md)
 //   DASHBOARD_PASSWORD=...      (Settings → Environment Variables)
 //
 // Run:  node local-server.js   →  http://localhost:3000
@@ -13,7 +13,6 @@
 const http = require('http');
 const fs = require('fs');
 const path = require('path');
-const { put, list } = require('@vercel/blob');
 
 // Load .env.local into process.env (no dependency needed)
 const envFile = path.join(__dirname, '.env.local');
@@ -28,7 +27,6 @@ if (fs.existsSync(envFile)) {
 
 const PORT = process.env.PORT || 3000;
 const ROOT = __dirname;
-const FORM_TYPES = ['contact', 'enquiry', 'career'];
 
 const MIME = {
   '.html': 'text/html; charset=utf-8', '.css': 'text/css', '.js': 'text/javascript',
@@ -44,62 +42,30 @@ function json(res, status, obj) {
   res.end(JSON.stringify(obj));
 }
 
-async function handleApi(req, res, url) {
-  if (url.pathname === '/api/submit' && req.method === 'POST') {
-    let body = '';
-    req.on('data', (c) => { body += c; });
-    req.on('end', async () => {
-      try {
-        const { form, data } = JSON.parse(body || '{}');
-        if (!FORM_TYPES.includes(form) || !data || typeof data !== 'object') {
-          return json(res, 400, { ok: false, error: 'Invalid payload' });
-        }
-        if (!process.env.BLOB_READ_WRITE_TOKEN) {
-          return json(res, 200, { ok: false, error: 'BLOB_READ_WRITE_TOKEN missing in .env.local' });
-        }
-        const pathname = `submissions/${form}/${Date.now()}-${Math.random().toString(36).slice(2, 8)}.json`;
-        await put(pathname, JSON.stringify({ form, ts: new Date().toISOString(), data }), {
-          access: 'public', contentType: 'application/json', addRandomSuffix: false
-        });
-        json(res, 200, { ok: true });
-      } catch (err) {
-        json(res, 500, { ok: false, error: String(err) });
-      }
-    });
-    return true;
-  }
+// Runs the real Vercel functions from api/, giving them the same req/res helpers.
+const API = {
+  '/api/submit': require('./api/submit'),
+  '/api/submissions': require('./api/submissions')
+};
 
-  if (url.pathname === '/api/submissions' && req.method === 'GET') {
-    const key = url.searchParams.get('key') || '';
-    if (!process.env.DASHBOARD_PASSWORD) {
-      return json(res, 501, { ok: false, error: 'DASHBOARD_PASSWORD missing in .env.local' });
-    }
-    if (key !== process.env.DASHBOARD_PASSWORD) {
-      return json(res, 401, { ok: false, error: 'Wrong password.' });
-    }
-    if (!process.env.BLOB_READ_WRITE_TOKEN) {
-      return json(res, 501, { ok: false, error: 'BLOB_READ_WRITE_TOKEN missing in .env.local' });
-    }
-    try {
-      const { blobs } = await list({ prefix: 'submissions/' });
-      const records = await Promise.all(blobs.map(async (b) => {
-        try {
-          const r = await fetch(b.url);
-          return r.ok ? await r.json() : null;
-        } catch { return null; }
-      }));
-      json(res, 200, { ok: true, submissions: records.filter(Boolean).sort((a, b) => (a.ts < b.ts ? 1 : -1)) });
-    } catch (err) {
-      json(res, 500, { ok: false, error: String(err) });
-    }
-    return true;
-  }
-  return false;
+async function handleApi(req, res, url) {
+  const handler = API[url.pathname];
+  if (!handler) return false;
+  let body = '';
+  for await (const chunk of req) body += chunk;
+  try { req.body = JSON.parse(body || '{}'); } catch { req.body = undefined; }
+  req.query = Object.fromEntries(url.searchParams);
+  res.status = (code) => { res.statusCode = code; return res; };
+  res.json = (obj) => { res.setHeader('Content-Type', 'application/json'); res.end(JSON.stringify(obj)); };
+  await handler(req, res);
+  return true;
 }
 
 function serveStatic(res, url) {
   let p = decodeURIComponent(url.pathname);
   if (p.endsWith('/')) p += 'index.html';
+  // .env.local holds live tokens: never serve dotfiles
+  if (p.split(/[\\/]/).some((part) => part.startsWith('.'))) { res.writeHead(403); return res.end('Forbidden'); }
   const file = path.normalize(path.join(ROOT, p));
   if (!file.startsWith(ROOT)) { res.writeHead(403); return res.end('Forbidden'); }
   fs.readFile(file, (err, buf) => {
@@ -117,10 +83,10 @@ const server = http.createServer((req, res) => {
 });
 
 server.listen(PORT, () => {
-  const hasToken = !!process.env.BLOB_READ_WRITE_TOKEN;
+  const hasToken = !!process.env.PRIVATE_BLOB_READ_WRITE_TOKEN;
   const hasPass = !!process.env.DASHBOARD_PASSWORD;
   console.log(`Site:        http://localhost:${PORT}`);
   console.log(`Dashboard:   http://localhost:${PORT}/dashboard.html`);
-  console.log(`Blob token:  ${hasToken ? 'found' : 'MISSING — add BLOB_READ_WRITE_TOKEN to .env.local'}`);
+  console.log(`Blob token:  ${hasToken ? 'found' : 'MISSING — add PRIVATE_BLOB_READ_WRITE_TOKEN to .env.local'}`);
   console.log(`Password:    ${hasPass ? 'found' : 'MISSING — add DASHBOARD_PASSWORD to .env.local'}`);
 });

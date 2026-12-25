@@ -1,0 +1,9 @@
+# Not part of the website: keep these out of the Vercel deployment.
+/docs
+/scripts
+/local-server.js
+/dev-server.py
+/andrology_content.html
+/assets/blog/Blog.docx
+/README.md
+/.zcodeignore

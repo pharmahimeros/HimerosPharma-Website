@@ -10,6 +10,7 @@ Run:  python dev-server.py  →  http://localhost:8000
 import http.server
 import os
 import re
+import urllib.parse
 
 PORT = 8010
 ROOT = os.path.dirname(os.path.abspath(__file__))
@@ -28,6 +29,14 @@ MIME = {
 class Handler(http.server.SimpleHTTPRequestHandler):
     def __init__(self, *args, **kwargs):
         super().__init__(*args, directory=ROOT, **kwargs)
+
+    def send_head(self):
+        # .env.local holds live tokens: never serve dotfiles
+        path = urllib.parse.unquote(self.path.split('?')[0])
+        if any(part.startswith('.') for part in re.split(r'[\\/]', path)):
+            self.send_error(403)
+            return None
+        return super().send_head()
 
     def guess_type(self, path):
         ext = os.path.splitext(str(path))[1].lower()

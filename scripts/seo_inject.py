@@ -12,10 +12,9 @@ Usage:
     python scripts/seo_inject.py
 
 Before running:
-  1. Edit SITE_DOMAIN below to match your actual production domain.
-  2. Review PAGE_CONFIG below to set per-page descriptions, types, and images.
-  3. Run:  python scripts/seo_inject.py
-  4. Commit and deploy to Vercel.
+  1. Review PAGE_CONFIG below to set per-page titles, descriptions, types, and images.
+  2. Run:  python scripts/seo_inject.py  (safe to re-run; replaces the earlier block)
+  3. Commit and deploy to Vercel.
 """
 
 from pathlib import Path
@@ -27,7 +26,8 @@ import html as html_mod
 # CONFIGURATION
 # =============================================================================
 
-SITE_DOMAIN = "https://himerospharma.in"
+# The live host. himerospharma.in redirects here, so search engines need the www form.
+SITE_DOMAIN = "https://www.himerospharma.in"
 SITE_NAME = "Himeros Pharma"
 SITE_LOGO = "/assets/brand/himeros-white-logo.png"
 DEFAULT_OG_IMAGE = "/assets/pages/hero-kidney.jpg"
@@ -54,7 +54,7 @@ ORGANIZATION_JSON_LD = {
     },
     "contactPoint": {
         "@type": "ContactPoint",
-        "telephone": "+91-90000-00000",
+        "telephone": "+91-141-4082061",
         "contactType": "customer service",
         "email": "info@himerospharma.com",
         "availableLanguage": ["English", "Hindi"],
@@ -79,6 +79,7 @@ ORGANIZATION_JSON_LD = {
 PAGE_CONFIG = {
     # --- Core ---
     "index.html": {
+        "title": "Himeros Pharma - Specialty Pharmaceuticals, Jaipur",
         "description": (
             "Himeros Pharma turns scientific breakthroughs into therapies that improve lives. "
             "Specialty pharmaceuticals in Andrology, Sexology, Nephrology, Urology & IVF/Gynecology. "
@@ -87,6 +88,7 @@ PAGE_CONFIG = {
         "type": "website",
     },
     "about.html": {
+        "title": "About Us - Himeros Pharma",
         "description": (
             "About Himeros Pharma — established in 2019, based in Jaipur, Rajasthan. "
             "Quality-focused pharmaceutical solutions driving innovation in men's health, "
@@ -95,6 +97,7 @@ PAGE_CONFIG = {
         "type": "website",
     },
     "segment.html": {
+        "title": "Therapeutic Segments - Himeros Pharma",
         "description": (
             "Our therapeutic segments: Andrology/Sexology, Nephrology/Urology, and IVF/Gynecology. "
             "Specialized healthcare solutions from Himeros Pharma."
@@ -136,6 +139,7 @@ PAGE_CONFIG = {
         "type": "website",
     },
     "blog.html": {
+        "title": "Blog - Himeros Pharma",
         "description": (
             "Himeros Pharma blog — latest articles on men's health, kidney care, sexual wellness, "
             "fertility, and pharmaceutical innovation."
@@ -161,6 +165,7 @@ PAGE_CONFIG = {
         "type": "website",
     },
     "contact.html": {
+        "title": "Contact Us - Himeros Pharma",
         "description": (
             "Contact Himeros Pharma — inquiries, partnerships, and support. Based in Jaipur, Rajasthan."
         ),
@@ -208,7 +213,7 @@ PAGE_CONFIG = {
         "brand": "Himeros Pharma",
     },
     "product-curepcos.html": {
-        "description": "CurePCOS — PCOS/PCOD support supplement by Himeros Pharma.",
+        "description": "CurePCOS-M — metformin hydrochloride, inositols, L-methylfolate and mecobalamin tablets by Himeros Pharma. Use only as directed by your healthcare professional.",
         "type": "product",
         "image": "/assets/products/curepcos.png",
         "brand": "Himeros Pharma",
@@ -250,7 +255,7 @@ PAGE_CONFIG = {
         "brand": "Himeros Pharma",
     },
     "product-himdriol.html": {
-        "description": "Himdriol — men's health supplement by Himeros Pharma.",
+        "description": "Himdriol — testosterone undecanoate 40 mg softgel capsules by Himeros Pharma. Use only as directed by your healthcare professional.",
         "type": "product",
         "image": "/assets/products/himdriol.png",
         "brand": "Himeros Pharma",
@@ -280,7 +285,7 @@ PAGE_CONFIG = {
         "brand": "Himeros Pharma",
     },
     "product-himtam-d.html": {
-        "description": "HimTam-D — men's health supplement by Himeros Pharma.",
+        "description": "HimTam-D — tamsulosin hydrochloride (prolonged-release) and dutasteride capsules by Himeros Pharma. Use only as directed by your healthcare professional.",
         "type": "product",
         "image": "/assets/products/himtam-d.png",
         "brand": "Himeros Pharma",
@@ -322,25 +327,25 @@ PAGE_CONFIG = {
         "brand": "Himeros Pharma",
     },
     "product-tadox-10.html": {
-        "description": "Tadox 10 — men's health supplement by Himeros Pharma.",
+        "description": "Tadox 10 — micronized tadalafil 10 mg tablets by Himeros Pharma. Use only as directed by your healthcare professional.",
         "type": "product",
         "image": "/assets/products/tadox-10.png",
         "brand": "Himeros Pharma",
     },
     "product-tadox-2-5.html": {
-        "description": "Tadox 2.5 — men's health supplement by Himeros Pharma.",
+        "description": "Tadox 2.5 — low-dose micronized tadalafil tablets by Himeros Pharma. Use only as directed by your healthcare professional.",
         "type": "product",
         "image": "/assets/products/tadox-2-5.png",
         "brand": "Himeros Pharma",
     },
     "product-tadox-5.html": {
-        "description": "Tadox 5 — men's health supplement by Himeros Pharma.",
+        "description": "Tadox 5 — micronized tadalafil 5 mg tablets by Himeros Pharma. Use only as directed by your healthcare professional.",
         "type": "product",
         "image": "/assets/products/tadox-5.png",
         "brand": "Himeros Pharma",
     },
     "product-tadox-dp.html": {
-        "description": "Tadox DP — men's health supplement by Himeros Pharma.",
+        "description": "Tadox DP — dapoxetine hydrochloride and tadalafil tablets by Himeros Pharma. Use only as directed by your healthcare professional.",
         "type": "product",
         "image": "/assets/products/tadox-dp.png",
         "brand": "Himeros Pharma",
@@ -442,7 +447,7 @@ PAGE_CONFIG = {
 }
 
 # Pages to skip entirely (private / utility)
-SKIP_PAGES = {"dashboard.html", "career-apply.html", "product-enquiry.html"}
+SKIP_PAGES = {"dashboard.html", "career-apply.html", "product-enquiry.html", "andrology_content.html"}
 
 # =============================================================================
 # HELPERS
@@ -479,7 +484,8 @@ def slug_from_filename(filename: str) -> str:
 def canonical_url(filename: str) -> str:
     if filename == "index.html":
         return SITE_DOMAIN + "/"
-    return f"{SITE_DOMAIN}/{filename}"
+    # vercel.json sets cleanUrls, so /page.html redirects to /page
+    return f"{SITE_DOMAIN}/{slug_from_filename(filename)}"
 
 
 def og_image_for(page_config: dict) -> str:
@@ -530,7 +536,7 @@ def _keywords_for(page_config: dict, title: str) -> str:
     base = "Himeros Pharma, pharmaceutical, Jaipur, Rajasthan, men's health, kidney care, IVF, gynecology, sexology"
     ptype = page_config.get("type", "website")
     if ptype == "product":
-        base += f", {title}, men's wellness supplement, kidney supplement, fertility supplement"
+        base += f", {title}"
     elif ptype == "article":
         base += f", health article, {title}, wellness guide"
     return base
@@ -618,22 +624,22 @@ def build_json_ld(page_config: dict, title: str, filename: str, h1: str) -> str:
         pos = 2
         if filename.startswith("product-"):
             breadcrumb["itemListElement"].append(
-                {"@type": "ListItem", "position": pos, "name": "Products", "item": f"{SITE_DOMAIN}/products.html"}
+                {"@type": "ListItem", "position": pos, "name": "Products", "item": f"{SITE_DOMAIN}/products"}
             )
             pos += 1
         elif filename.startswith("blog-"):
             breadcrumb["itemListElement"].append(
-                {"@type": "ListItem", "position": pos, "name": "Blog", "item": f"{SITE_DOMAIN}/blog.html"}
+                {"@type": "ListItem", "position": pos, "name": "Blog", "item": f"{SITE_DOMAIN}/blog"}
             )
             pos += 1
         elif filename.startswith("segment-"):
             breadcrumb["itemListElement"].append(
-                {"@type": "ListItem", "position": pos, "name": "Segments", "item": f"{SITE_DOMAIN}/segment.html"}
+                {"@type": "ListItem", "position": pos, "name": "Segments", "item": f"{SITE_DOMAIN}/segment"}
             )
             pos += 1
         elif filename.startswith("event-"):
             breadcrumb["itemListElement"].append(
-                {"@type": "ListItem", "position": pos, "name": "Events", "item": f"{SITE_DOMAIN}/gallery.html"}
+                {"@type": "ListItem", "position": pos, "name": "Events", "item": f"{SITE_DOMAIN}/gallery"}
             )
             pos += 1
         breadcrumb["itemListElement"].append(
@@ -649,8 +655,29 @@ def build_json_ld(page_config: dict, title: str, filename: str, h1: str) -> str:
     return "\n\n".join(json_ld_blocks)
 
 
+SEO_BLOCK = re.compile(r"[ \t]*<!-- SEO Meta Tags -->.*?(?=[ \t]*</head>)", re.DOTALL | re.IGNORECASE)
+
+
+def ensure_doctype(content: str) -> str:
+    """Without a doctype browsers fall back to quirks mode."""
+    bom = "\ufeff" if content.startswith("\ufeff") else ""
+    body = content[len(bom):]
+    if body.lstrip().lower().startswith("<!doctype"):
+        return content
+    return f"{bom}<!DOCTYPE html>\n{body}"
+
+
 def inject_seo(content: str, page_config: dict, filename: str) -> str:
     title = extract_title(content)
+    if page_config.get("title"):
+        title = page_config["title"]
+        content = re.sub(
+            r"<title>.*?</title>",
+            lambda _: f"<title>{html_mod.escape(title, quote=False)}</title>",
+            content,
+            count=1,
+            flags=re.DOTALL | re.IGNORECASE,
+        )
     h1 = extract_h1(content)
 
     # Build the full head insertion
@@ -662,8 +689,8 @@ def inject_seo(content: str, page_config: dict, filename: str) -> str:
     # Insert right before </head>
     if re.search(r"</head>", content, re.IGNORECASE):
         content = re.sub(
-            r"</head>",
-            insertion + "  </head>",
+            r"[ \t]*</head>",
+            lambda _: insertion + "  </head>",
             content,
             count=1,
             flags=re.IGNORECASE,
@@ -688,24 +715,24 @@ def main():
             continue
 
         cfg = PAGE_CONFIG.get(filename, {"description": DEFAULT_DESCRIPTION, "type": "website"})
-        content = read_page(path)
+        content = original = read_page(path)
 
-        # Idempotency: skip if already injected
-        if 'rel="canonical"' in content or '<meta property="og:title"' in content:
-            print(f"[EXISTS] {filename} (already has SEO tags)")
+        # Drop the block from an earlier run so config changes reach every page
+        content = SEO_BLOCK.sub("", content, count=1)
+
+        new_content = ensure_doctype(inject_seo(content, cfg, filename))
+        if new_content == original:
+            print(f"[SAME] {filename}")
             skipped += 1
             continue
-
-        new_content = inject_seo(content, cfg, filename)
         write_page(path, new_content)
         print(f"[OK] {filename}")
         processed += 1
 
     print(f"\nDone: {processed} pages updated, {skipped} skipped.")
     print("\nNext steps:")
-    print("  1. Update SITE_DOMAIN in this script to your real domain.")
-    print("  2. Review PAGE_CONFIG descriptions for accuracy.")
-    print("  3. Deploy to Vercel and submit sitemap.xml to Google Search Console.")
+    print("  1. Review PAGE_CONFIG descriptions for accuracy.")
+    print("  2. Deploy to Vercel and submit sitemap.xml to Google Search Console.")
 
 
 if __name__ == "__main__":
