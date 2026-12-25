@@ -1,0 +1,130 @@
+{
+  "books": [
+    {
+      "title": "Handbook of Sexual Medicine",
+      "publisher": "Tulika Collections",
+      "edition": "Second Edition",
+      "image": "assets/pages/sexual-medicine-book.png",
+      "theme": "from-slate-900 via-brand-900 to-blue-950",
+      "tags": [
+        {
+          "label": "Sexual Medicine",
+          "color": "brand"
+        },
+        {
+          "label": "Clinical Reference",
+          "color": "emerald"
+        }
+      ],
+      "summary": "Handbook of Sexual Medicine is a comprehensive clinical reference covering human sexual physiology and the complexities of sexual pathology. It explores sexual response, dysfunctions, HSDD, erectile dysfunction, premature ejaculation, and vaginismus.",
+      "description": "Handbook of Sexual Medicine is a comprehensive clinical reference covering the fundamentals of human sexual physiology and the complexities of sexual pathology. It explores sexual response in men and women, male and female sexual dysfunctions, and conditions such as hypoactive sexual desire disorder (HSDD), erectile dysfunction, premature and delayed ejaculation, dyspareunia, vaginismus, and other sexual concerns. The book also examines psychological, biological, relationship, and situational factors contributing to sexual dysfunction. With its structured approach, it serves as an indispensable clinical roadmap.",
+      "audience": "Clinicians, Andrologists, Sexologists, Gynecologists, General Practitioners",
+      "highlights": [
+        "Structured diagnostic approach for sexual dysfunctions",
+        "Biological, psychological, and relational factor analysis",
+        "Updated 2nd Edition clinical practice guidelines"
+      ]
+    },
+    {
+      "title": "Sex Therapy: A Clinician's Guide",
+      "publisher": "Tulika Collections",
+      "edition": "First Edition",
+      "image": "assets/pages/sex-tharapy-book.png",
+      "imageAlt": "Sex Therapy - A Clinician's Guide",
+      "theme": "from-emerald-950 via-green-900 to-teal-950",
+      "tags": [
+        {
+          "label": "Sex Therapy",
+          "color": "emerald"
+        },
+        {
+          "label": "Clinician's Guide",
+          "color": "purple"
+        }
+      ],
+      "summary": "A practical, structured resource for practitioners navigating sexual health interventions. Includes sensate focus techniques, systematic protocols for male & female dysfunctions, obstacle navigation, and ethical guidelines.",
+      "description": "Sex Therapy: A Clinician's Guide serves as a practical, structured resource for practitioners navigating sexual health interventions. Beginning with foundational concepts and clinical practice guidelines—including techniques like sensate focus—the book systematically addresses specific male and female sexual dysfunctions, such as erectile dysfunction, premature ejaculation, vaginismus, and arousal disorders. Beyond symptom management, it provides valuable guidance on navigating therapy obstacles, handling termination, assessing treatment outcomes, and maintaining ethical standards in practice.",
+      "audience": "Sex Therapists, Psychologists, Counselors, Psychiatrists, Healthcare Providers",
+      "highlights": [
+        "Step-by-step Sensate Focus & Behavioral Protocols",
+        "Treatment outcome assessment frameworks",
+        "Navigating therapy obstacles, ethics, and termination"
+      ]
+    },
+    {
+      "title": "Making Sense",
+      "publisher": "Tulika Collections",
+      "edition": "Relationship Guide",
+      "image": "assets/pages/making-sense-book.png",
+      "theme": "from-blue-950 via-indigo-900 to-slate-900",
+      "tags": [
+        {
+          "label": "Relationships",
+          "color": "blue"
+        },
+        {
+          "label": "Practical Guide",
+          "color": "amber"
+        }
+      ],
+      "summary": "A thoughtful and practical guide addressing questions, doubts, and everyday dilemmas couples face before and during early marriage. Explores body awareness, intimacy, sexual expectations, and open communication.",
+      "description": "Making Sense is a thoughtful and practical guide that addresses the questions, doubts, and everyday dilemmas couples may face before and during the early stages of marriage. It explores topics around the body, intimacy, sexual expectations, communication, relationships, and the realities of adjusting to life with a partner. By bringing often-unspoken concerns into an open and approachable conversation, the book helps couples understand themselves and each other better, moving beyond myths and confusion towards a healthier, more comfortable, and fulfilling relationship.",
+      "audience": "Newlyweds, Couples, Relationship Counselors, General Readers",
+      "highlights": [
+        "De-bunking common sexual & relationship myths",
+        "Practical guidance for effective intimacy communication",
+        "Empathetic framework for pre-marital & early marriage transition"
+      ]
+    },
+    {
+      "title": "Sexual Facets of Medical Practice",
+      "publisher": "Tulika Collections",
+      "edition": "Medical Reference",
+      "image": "assets/pages/sexual-facets-book.png",
+      "theme": "from-indigo-950 via-slate-900 to-purple-950",
+      "tags": [
+        {
+          "label": "Medical Reference",
+          "color": "indigo"
+        },
+        {
+          "label": "Clinical Specialty",
+          "color": "emerald"
+        }
+      ],
+      "summary": "Examines sexual health across cardiovascular, respiratory, neurological, urological, gynecological, endocrine, and psychiatric conditions. An essential multi-specialty reference for general medicine practitioners.",
+      "description": "Sexual Facets of Medical Practice is a comprehensive medical reference that explores the relationship between sexual health and a wide range of medical conditions. The book examines sexual dysfunction across cardiovascular, respiratory, neurological, urological, gynecological, endocrine, psychiatric, dermatological and other conditions, while also addressing sexuality in ageing, cancer, diabetes, fertility, sexually transmitted infections and treatment-related sexual dysfunction.",
+      "audience": "Multi-specialty Physicians, Urologists, Gynecologists, Cardiologists, Endocrinologists",
+      "highlights": [
+        "Multi-system analysis: Cardiac, Endocrine, Neuro & Sexual Health",
+        "Management of drug-induced & illness-related sexual dysfunction",
+        "Holistic patient care integration across medical disciplines"
+      ]
+    },
+    {
+      "title": "Clinical Methods in Sexual Medicine",
+      "publisher": "Tulika Collections",
+      "edition": "Clinical Manual",
+      "image": "assets/pages/clinical-methods-in-sexual-medicine-book.png",
+      "theme": "from-teal-950 via-emerald-900 to-slate-950",
+      "tags": [
+        {
+          "label": "Clinical Manual",
+          "color": "teal"
+        },
+        {
+          "label": "Practical Guide",
+          "color": "brand"
+        }
+      ],
+      "summary": "A practical manual dedicated to the art of sexual health consultation. Includes 40 carefully curated real-world case scenarios providing a virtual clinic experience for clinicians and trainees.",
+      "description": "Bridging the gap between theoretical knowledge and clinical practice, Clinical Methods in Sexual Medicine is the first comprehensive manual dedicated to the practical art of the Sexual Health consultation. Designed for both seasoned practitioners and clinicians-in-training, this text provides a structured, evidence-based roadmap for navigating the complexities of Sexual Dysfunctions with professional precision and empathy. A distinctive feature of this volume is the inclusion of 40 carefully curated case scenarios.",
+      "audience": "Resident Doctors, Clinicians in Training, Sexologists, Medical Educators",
+      "highlights": [
+        "40 Virtual Clinic real-world case scenarios",
+        "Consultation protocols and history-taking frameworks",
+        "Practical diagnostic decision trees for sexual disorders"
+      ]
+    }
+  ]
+}

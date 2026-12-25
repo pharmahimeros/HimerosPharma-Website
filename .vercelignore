@@ -1,5 +1,6 @@
 # Not part of the website: keep these out of the Vercel deployment.
 /docs
+/content
 /scripts
 /local-server.js
 /dev-server.py
@@ -7,3 +8,4 @@
 /assets/blog/Blog.docx
 /README.md
 /.zcodeignore
+/.cms-uploads

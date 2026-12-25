@@ -1,0 +1,952 @@
+{
+  "categories": [
+    {
+      "id": "andrology-sexology",
+      "label": "Andrology/Sexology",
+      "heading": "ANDROLOGY / SEXOLOGY",
+      "color": "brand",
+      "groups": [
+        {
+          "id": "erectile-dysfunction-ed",
+          "title": "ERECTILE DYSFUNCTION (ED)",
+          "badge": "ED",
+          "color": "blue",
+          "badgeColor": "purple",
+          "tint": "brand",
+          "tall": true,
+          "products": [
+            {
+              "slug": "product-himract-pro"
+            },
+            {
+              "slug": "product-himract-gold"
+            },
+            {
+              "slug": "product-himract-capsule"
+            },
+            {
+              "slug": "product-himract-gel"
+            },
+            {
+              "slug": "product-durahim-gel"
+            },
+            {
+              "slug": "product-tadox-2-5"
+            },
+            {
+              "slug": "product-tadox-10"
+            }
+          ]
+        },
+        {
+          "id": "premature-ejaculation-pme",
+          "title": "PREMATURE EJACULATION (PME)",
+          "badge": "PME",
+          "color": "red",
+          "badgeColor": "purple",
+          "tint": "brand",
+          "tall": true,
+          "products": [
+            {
+              "slug": "product-erectlong"
+            },
+            {
+              "slug": "product-himract-pro"
+            },
+            {
+              "slug": "product-himract-gold"
+            },
+            {
+              "slug": "product-tadox-dp"
+            },
+            {
+              "slug": "product-durahim-gel"
+            },
+            {
+              "slug": "product-durahim-30",
+              "text": "Premature Ejaculation Therapy · 1*10 Tablets/Strip"
+            },
+            {
+              "slug": "product-librt-pro"
+            },
+            {
+              "slug": "product-librt-tablet"
+            }
+          ]
+        },
+        {
+          "id": "low-libido",
+          "title": "LOW LIBIDO",
+          "badge": "Low Libido",
+          "color": "amber",
+          "badgeColor": "amber",
+          "tint": "brand",
+          "tall": true,
+          "products": [
+            {
+              "slug": "product-himract-pro"
+            },
+            {
+              "slug": "product-himract-gold"
+            },
+            {
+              "slug": "product-himract-capsule"
+            },
+            {
+              "slug": "product-librt-pro"
+            },
+            {
+              "slug": "product-librt-tablet"
+            }
+          ]
+        },
+        {
+          "id": "male-infertility",
+          "title": "MALE INFERTILITY",
+          "badge": "Male Infertility",
+          "color": "teal",
+          "badgeColor": "teal",
+          "tint": "teal",
+          "tall": true,
+          "products": [
+            {
+              "slug": "product-androwin",
+              "text": "Male Infertility & IVF Support · 1*10 Capsules/Strip"
+            },
+            {
+              "slug": "product-himract-pro"
+            }
+          ]
+        },
+        {
+          "id": "hypogonadism",
+          "title": "HYPOGONADISM",
+          "badge": "Hypogonadism",
+          "color": "purple",
+          "badgeColor": "purple",
+          "tint": "purple",
+          "products": [
+            {
+              "slug": "product-himdriol"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "nephrology-urology",
+      "label": "Nephrology/Urology",
+      "heading": "NEPHROLOGY / UROLOGY",
+      "color": "green",
+      "groups": [
+        {
+          "id": "rd-renal-disease",
+          "title": "RD (RENAL DISEASE)",
+          "badge": "RD",
+          "color": "green",
+          "badgeColor": "green",
+          "tint": "green",
+          "products": [
+            {
+              "slug": "product-prokd-15",
+              "name": "ProKD-15",
+              "text": "Gut-Kidney Synbiotic Therapy · 1*10 Capsules/Strip"
+            },
+            {
+              "slug": "product-alpha-kd",
+              "name": "Alpha KD"
+            }
+          ]
+        },
+        {
+          "id": "dkd-diabetic-kidney-disease",
+          "title": "DKD (DIABETIC KIDNEY DISEASE)",
+          "badge": "DKD",
+          "color": "teal",
+          "badgeColor": "teal",
+          "tint": "teal",
+          "products": [
+            {
+              "slug": "product-acytron-forte"
+            },
+            {
+              "slug": "product-acytron-kd"
+            }
+          ]
+        },
+        {
+          "id": "bph-benign-prostatic-hyperplasia",
+          "title": "BPH (BENIGN PROSTATIC HYPERPLASIA)",
+          "badge": "BPH",
+          "color": "cyan",
+          "badgeColor": "cyan",
+          "tint": "cyan",
+          "products": [
+            {
+              "slug": "product-himtam-d",
+              "name": "Himtam-D"
+            },
+            {
+              "slug": "product-tadox-5"
+            }
+          ]
+        },
+        {
+          "id": "kidney-stones",
+          "title": "KIDNEY STONES",
+          "badge": "Kidney Stones",
+          "color": "emerald",
+          "badgeColor": "emerald",
+          "tint": "emerald",
+          "products": [
+            {
+              "slug": "product-stoxlate"
+            }
+          ]
+        },
+        {
+          "id": "immunity-management",
+          "title": "IMMUNITY MANAGEMENT",
+          "badge": "Immunity",
+          "color": "lime",
+          "badgeColor": "lime",
+          "tint": "lime",
+          "products": [
+            {
+              "slug": "product-rekover"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "ivf-gynecology",
+      "label": "IVF/Gynecology",
+      "heading": "IVF / GYNECOLOGY",
+      "color": "pink",
+      "groups": [
+        {
+          "id": "female-infertility",
+          "title": "FEMALE INFERTILITY",
+          "badge": "Female Infertility",
+          "color": "pink",
+          "badgeColor": "pink",
+          "tint": "pink",
+          "products": [
+            {
+              "slug": "product-foliguard"
+            },
+            {
+              "slug": "product-himract-gel"
+            },
+            {
+              "slug": "product-librt-pro"
+            },
+            {
+              "slug": "product-librt-tablet"
+            }
+          ]
+        },
+        {
+          "id": "pcos",
+          "title": "PCOS",
+          "badge": "PCOS",
+          "color": "rose",
+          "badgeColor": "rose",
+          "tint": "rose",
+          "products": [
+            {
+              "slug": "product-curepcos",
+              "name": "CurePCOSM"
+            }
+          ]
+        },
+        {
+          "id": "maternity-supplement",
+          "title": "MATERNITY SUPPLEMENT",
+          "badge": "Maternity",
+          "color": "fuchsia",
+          "badgeColor": "fuchsia",
+          "tint": "fuchsia",
+          "products": [
+            {
+              "slug": "product-embry-s"
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "products": [
+    {
+      "slug": "product-himract-pro",
+      "name": "Himract Pro",
+      "image": "assets/products/himract-pro_nobg-2.png",
+      "logo": "assets/products/himract-pro.png",
+      "tags": [
+        {
+          "label": "Andrology",
+          "color": "brand"
+        },
+        {
+          "label": "Sexology",
+          "color": "purple"
+        }
+      ],
+      "subtitle": "Male Sexual Dysfunction & Infertility",
+      "cardText": "Male Sexual Dysfunction & Infertility · One Sachet of 5 gms",
+      "description": "A synergistic combination of HIMRACT PRO works through a multi-targeted mechanism designed to address the vascular, hormonal, neurological, and psychological components of male sexual dysfunction. It enhances nitric oxide synthesis, promoting vasodilation, improved penile blood flow, and erection, boosts endogenous testosterone production, libido, stamina, and sexual performance. Improving microcirculation and cavernosal blood supply. And, modulates stress-related neurotransmitter imbalance, improving mood and sexual confidence. Himract Pro supports Erection, Rigidity, Duration, Orgasm, Satisfaction in Male supperfing from Sexual Dysfunction..",
+      "composition": "L-arginine + Tribulus Terrestris + Fenugreek Extract + Hypericum Perforatum + Mucuna Pruriens + Gingko Biloba + Zinc + Vitamin B6",
+      "packaging": "One Sachet of 5 gms",
+      "usage": "Management of Low Libido, Erectile Dysfunction, Premature Ejaculation, Anorgasmia.",
+      "dosage": "As directed by your healthcare professional.",
+      "sideEffects": "Generally well tolerated when taken as prescribed. Consult your physician if any unwanted effects occur.",
+      "metaDescription": "Himract Pro — male sexual dysfunction and infertility support by Himeros Pharma."
+    },
+    {
+      "slug": "product-himract-gold",
+      "name": "Himract Gold",
+      "image": "assets/products/himract-gold-med_nobg.png",
+      "logo": "assets/products/himract-gold.png",
+      "tags": [
+        {
+          "label": "Andrology",
+          "color": "brand"
+        },
+        {
+          "label": "Sexology",
+          "color": "purple"
+        }
+      ],
+      "subtitle": "Advanced Male Sexual Performance",
+      "cardText": "Advanced Male Sexual Performance · 1*15 Tablets/ Strip",
+      "description": "A scientifically designed multi-mechanistic formulation that supports male sexual performance, vitality, and reproductive wellness through vascular, hormonal, neurological, and metabolic pathways. It enhances nitric oxide production and blood flow, supports endothelial function and antioxidant protection. Boost testosterone balance, libido, stamina, mood, and orgasmic response. Himract Gold also improves nutrient absorption, making the formulation a comprehensive support therapy for male sexual dysfunction and performance enhancement, with Power of 12 solid components acting as the most upgraded product in Male Sexual Dysfunction.",
+      "composition": "L-arginine + L-citrulline + Bioperine (Black Pepper Extract) + Alga Ecklonia Bicyclis + Tribulus Terrestris + Pine Bark Extract + Fenugreek Extract + Hypericum Perforatum + Mucuna Pruriens + Gingko Biloba + Zinc + Vitamin D2 + Yohimbe Bark Extract",
+      "packaging": "1*15 Tablets/ Strip",
+      "usage": "Management of Low Libido, Erectile Dysfunction, Premature Ejaculation, Anorgasmia.",
+      "dosage": "As directed by your healthcare professional.",
+      "sideEffects": "Generally well tolerated when taken as prescribed. Consult your physician if any unwanted effects occur.",
+      "metaDescription": "Himract Gold — advanced male sexual performance by Himeros Pharma."
+    },
+    {
+      "slug": "product-himract-capsule",
+      "name": "Himract Capsule",
+      "image": "assets/products/himract_nobg.png",
+      "logo": "assets/products/himract-capsule.png",
+      "tags": [
+        {
+          "label": "Andrology",
+          "color": "brand"
+        },
+        {
+          "label": "Sexology",
+          "color": "purple"
+        }
+      ],
+      "subtitle": "Male Sexual Vitality & Performance Support",
+      "cardText": "Male Performance Support · 10 Capsules/Strip",
+      "description": "Himract Capsule combines multiple evidence-based ingredients that work synergistically to address the vascular, hormonal, neurological, and psychological aspects of male sexual dysfunction. It promotes nitric oxide synthesis to enhance vasodilation, penile perfusion, and erectile function, while supporting endogenous testosterone production to improve libido, stamina, and sexual performance. The formulation also enhances cavernosal microcirculation, optimizes reproductive health, and helps restore neurotransmitter balance associated with stress, thereby improving mood, confidence, and overall sexual well-being. By targeting multiple pathways simultaneously, Himract Capsule provides comprehensive support for male sexual and reproductive health.",
+      "composition": "L-arginine + Tribulus Terrestris + Fenugreek Extract + Hypericum Perforatum + Zinc + Vitamin B6",
+      "packaging": "1*10 Capsules/Strip",
+      "usage": "Management of Low Libido, Erectile Dysfunction, Premature Ejaculation, Anorgasmia.",
+      "dosage": "As directed by your healthcare professional.",
+      "sideEffects": "Generally well tolerated when taken as prescribed. Consult your physician if any unwanted effects occur.",
+      "metaDescription": "Himract Capsule — male sexual vitality and performance by Himeros Pharma."
+    },
+    {
+      "slug": "product-androwin",
+      "name": "Androwin",
+      "image": "assets/products/androwin_nobg.png",
+      "logo": "assets/products/androwin.png",
+      "tags": [
+        {
+          "label": "Andrology",
+          "color": "brand"
+        },
+        {
+          "label": "IVF",
+          "color": "pink"
+        }
+      ],
+      "subtitle": "Male Infertility & IVF Support",
+      "cardText": "Male Infertility & IVF Support · 1 x 10 Cap/ strip",
+      "description": "A scientifically formulated antioxidant and mitochondrial support therapy designed to improve male fertility by enhancing sperm energy metabolism, motility, and cellular protection. Androwin improves mitochondrial function and ATP production, supporting sperm vitality and motility. It provides potent antioxidant protection against oxidative stress and DNA damage, while supports testosterone balance, spermatogenesis, and sperm quality. Together, the formulation offers comprehensive support for sperm count, motility, morphology, and overall reproductive health in male infertility management.",
+      "composition": "Ubiquinol Acetate (Reduced CoQ10) + L-Carnitine L-Tartrate 10% + Zinc Sulphate Monohydrate + Lycopene 6%",
+      "packaging": "1 x 10 Cap/ strip",
+      "usage": "Management of Male Infertility.",
+      "dosage": "As directed by your healthcare professional.",
+      "sideEffects": "Generally well tolerated when taken as prescribed. Consult your physician if any unwanted effects occur.",
+      "metaDescription": "Androwin — male infertility and IVF support supplement by Himeros Pharma."
+    },
+    {
+      "slug": "product-erectlong",
+      "name": "Erectlong",
+      "image": "assets/products/erectlong_nobg-2.png",
+      "logo": "assets/products/erectlong_nobg.png",
+      "tags": [
+        {
+          "label": "Sexology",
+          "color": "purple"
+        }
+      ],
+      "subtitle": "Premature Ejaculation",
+      "cardText": "Premature Ejaculation · 1*10 Tablets/Strip",
+      "description": "A scientifically balanced neurohormonal formulation designed to support ejaculatory control, sexual confidence, and overall male sexual wellness in premature ejaculation. It supports dopaminergic pathways involved in sexual response and pleasure, while it also helps modulate stress, anxiety, and neurotransmitter balance associated with performance-related dysfunction. Erectlong also supports stress adaptation, stamina, and hormonal balance, improve vitality, energy metabolism, and reproductive strength. Together, the formulation provides comprehensive support for ejaculatory control, sexual endurance, emotional well-being, and overall male reproductive health.",
+      "composition": "Mucuna Pruriens + Hypericum Perforatum + Withania Somnifera + Asphaltum Punja",
+      "packaging": "1*10 Tablets/Strip",
+      "usage": "Management of Premature Ejaculation.",
+      "dosage": "As directed by your healthcare professional.",
+      "sideEffects": "Generally well tolerated when taken as prescribed. Consult your physician if any unwanted effects occur.",
+      "metaDescription": "ErectLong — erectile dysfunction support by Himeros Pharma."
+    },
+    {
+      "slug": "product-tadox-2-5",
+      "name": "Tadox 2.5",
+      "image": "assets/products/tadox-2.5_nobg-2.png",
+      "logo": "assets/products/tadox-2.5.png",
+      "tags": [
+        {
+          "label": "Sexology",
+          "color": "purple"
+        }
+      ],
+      "subtitle": "Low-Dose Tadalafil Therapy",
+      "cardText": "Erectile Dysfunction · 1*10 Tablets/Strip",
+      "description": "2.5 is a low-dose tadalafil-based therapy designed to provide continuous support in erectile dysfunction (ED) and premature ejaculation (PME) through improved penile hemodynamics and sexual performance stability. By inhibiting PDE-5, it enhances nitric oxide-mediated vasodilation, improving penile blood flow, erection quality, and erectile sustainability. Daily low-dose therapy also helps reduce performance anxiety, improve sexual confidence, and enhance ejaculatory control by supporting consistent erectile function and prolonged sexual performance. Its long-acting profile makes it suitable for sustained, spontaneous, and long-term management of ED and PME.",
+      "composition": "Micronized Tadalafil",
+      "packaging": "1*10 Tablets/Strip",
+      "usage": "Management of Penile Vascular Health.",
+      "dosage": "As directed by your healthcare professional.",
+      "sideEffects": "Generally well tolerated when taken as prescribed. Consult your physician if any unwanted effects occur.",
+      "metaDescription": "Tadox 2.5 — low-dose micronized tadalafil tablets by Himeros Pharma. Use only as directed by your healthcare professional."
+    },
+    {
+      "slug": "product-tadox-5",
+      "name": "Tadox 5",
+      "image": "assets/products/tadox-5_nobg-3.png",
+      "logo": "assets/products/tadox-5.png",
+      "tags": [
+        {
+          "label": "Andrology",
+          "color": "brand"
+        }
+      ],
+      "subtitle": "BPH / LUTS Management",
+      "cardText": "BPH / LUTS Management · 1*10 Tablets/Strip",
+      "description": "TADOX 5 contains Micronized Tadalafil 5 mg, a highly effective once-daily oral formulation specifically approved for managing Benign Prostatic Hyperplasia (BPH) and Lower Urinary Tract Symptoms (LUTS), whether presenting with or without concurrent Erectile Dysfunction (ED). It offers a comprehensive, dual-action therapy by significantly improving total International Prostate Symptom Score (IPSS) and BPH Impact Index (BII) scores, while simultaneously reducing intraprostatic inflammation. By treating both urological blockages and sexual health complications, it delivers unified, continuous symptom relief and improves the overall Sexual Encounter Profile (SEP) score.",
+      "composition": "Micronized Tadalafil",
+      "packaging": "1*10 Tablets/Strip",
+      "usage": "Management of BPH / LUTS.",
+      "dosage": "As directed by your healthcare professional.",
+      "sideEffects": "Generally well tolerated when taken as prescribed. Consult your physician if any unwanted effects occur.",
+      "metaDescription": "Tadox 5 — micronized tadalafil 5 mg tablets by Himeros Pharma. Use only as directed by your healthcare professional.",
+      "shareImage": "assets/products/tadox-5.png"
+    },
+    {
+      "slug": "product-tadox-10",
+      "name": "Tadox 10",
+      "image": "assets/products/tadox-10_nobg-2.png",
+      "logo": "assets/products/tadox-10.png",
+      "tags": [
+        {
+          "label": "Sexology",
+          "color": "purple"
+        }
+      ],
+      "subtitle": "Erectile Dysfunction Therapy",
+      "cardText": "Erectile Dysfunction Therapy · 1*10 Tablets/Strip",
+      "description": "TADOX 10 contains Micronized Tadalafil 10 mg, a potent on-demand oral therapy for the management of Erectile Dysfunction (ED). By selectively inhibiting the phosphodiesterase type 5 (PDE-5) enzyme, it enhances nitric oxide-mediated smooth muscle relaxation in the corpus cavernosum, significantly improving penile blood flow, erection firmness, and maintenance. With an extended half-life of up to 36 hours, TADOX 10 allows for greater spontaneity and a more natural sexual experience, supporting improved confidence, partner satisfaction, and overall sexual performance. It is the recommended therapeutic dose for patients seeking reliable, fast-acting, and long-lasting relief from ED.",
+      "composition": "Micronized Tadalafil",
+      "packaging": "1*10 Tablets/Strip",
+      "usage": "Management of Erectile Dysfunction (ED).",
+      "dosage": "As directed by your healthcare professional.",
+      "sideEffects": "Generally well tolerated when taken as prescribed. Consult your physician if any unwanted effects occur.",
+      "metaDescription": "Tadox 10 — micronized tadalafil 10 mg tablets by Himeros Pharma. Use only as directed by your healthcare professional.",
+      "shareImage": "assets/products/tadox-10.png"
+    },
+    {
+      "slug": "product-tadox-dp",
+      "name": "Tadox DP",
+      "image": "assets/products/tadox-dp_nobg-2.png",
+      "logo": "assets/products/tadox-dp.png",
+      "tags": [
+        {
+          "label": "Sexology",
+          "color": "purple"
+        }
+      ],
+      "subtitle": "PE + ED Dual Therapy",
+      "cardText": "PE + ED Dual Therapy · 1*4 Tablets/Strip",
+      "description": "A dual-action formulation combining Dapoxetine Hydrochloride and Tadalafil designed to provide comprehensive management of premature ejaculation (PME) and erectile dysfunction (ED). Dapoxetine, a short-acting SSRI, helps improve ejaculatory control and increase intravaginal ejaculatory latency time (IELT) by modulating serotonin pathways, while Tadalafil enhances nitric oxide-mediated penile blood flow, improving erection quality and sustainability. Together, the combination supports improved sexual confidence, erection maintenance, ejaculatory control, and overall sexual satisfaction, making it an effective integrated therapy for men experiencing both PME and ED simultaneously.",
+      "composition": "Dapoxetine Hydrochloride + Tadalafil",
+      "packaging": "1*4 Tablets/Strip",
+      "usage": "Management of Premature Ejaculation / Erectile Dysfunction.",
+      "dosage": "As directed by your healthcare professional.",
+      "sideEffects": "Generally well tolerated when taken as prescribed. Consult your physician if any unwanted effects occur.",
+      "metaDescription": "Tadox DP — dapoxetine hydrochloride and tadalafil tablets by Himeros Pharma. Use only as directed by your healthcare professional.",
+      "shareImage": "assets/products/tadox-dp.png"
+    },
+    {
+      "slug": "product-himract-gel",
+      "name": "Himract Gel",
+      "image": "assets/products/himract-gel_nobg-2.png",
+      "logo": "assets/products/himract-gel.png",
+      "tags": [
+        {
+          "label": "Sexology",
+          "color": "purple"
+        },
+        {
+          "label": "Gynecology",
+          "color": "pink"
+        }
+      ],
+      "subtitle": "Topical Nitric Oxide Therapy",
+      "cardText": "Topical Nitric Oxide Therapy · One tube: 20 gm",
+      "description": "L-Arginine Gel 5% w/w is a topical nitric oxide-enhancing therapy designed to support erectile function and sexual performance in men with erectile dysfunction (ED) and premature ejaculation (PME). By increasing local nitric oxide availability, it promotes vasodilation, improved penile blood circulation, enhanced sensitivity, and erection quality. Improved rigidity and sustained erection may also help reduce performance anxiety and improve ejaculatory control. Its topical route allows targeted action with rapid local absorption, making it a supportive and non-invasive therapy for enhancing sexual confidence, performance stability, and overall intimate wellness.",
+      "composition": "L-Arginine Gel 5% w/w",
+      "packaging": "One tube: 20 gm",
+      "usage": "Management of Erectile Dysfunction, Sensory & Microcirculatory Enhancement in Females.",
+      "dosage": "As directed by your healthcare professional.",
+      "sideEffects": "Generally well tolerated when taken as prescribed. Consult your physician if any unwanted effects occur.",
+      "metaDescription": "Himract Gel — topical men's wellness by Himeros Pharma."
+    },
+    {
+      "slug": "product-durahim-gel",
+      "name": "Durahim Gel",
+      "image": "assets/products/durahim-gel_nobg-2.png",
+      "logo": "assets/products/durahim-gel.png",
+      "tags": [
+        {
+          "label": "Sexology",
+          "color": "purple"
+        }
+      ],
+      "subtitle": "Premature Ejaculation Management",
+      "cardText": "Premature Ejaculation Management · One Tube: 8 gm",
+      "description": "DURAHIM Gel features a synergistic dual-anesthetic formula combining Lidocaine Hydrochloride IP 2.5% w/w and Prilocaine IP 2.5% w/w. Indicated for Premature Ejaculation (PME), it provides rapid, localized desensitization to prolong latency time. When paired with pro-erectile treatments like HIMRACT Gel , it forms a comprehensive therapy for overlapping PME and Erectile Dysfunction (ED)—simultaneously sustaining optimal penile blood flow while delaying the ejaculatory reflex for complete sexual performance management.",
+      "composition": "Lidocaine Hydrochloride IP 2.5% w/w, Prilocaine IP 2.5% w/w",
+      "packaging": "One Tube: 8 gm",
+      "usage": "Management of Premature Ejaculation.",
+      "dosage": "As directed by your healthcare professional.",
+      "sideEffects": "Generally well tolerated when taken as prescribed. Consult your physician if any unwanted effects occur.",
+      "metaDescription": "Durahim Gel — topical men's wellness product by Himeros Pharma.",
+      "shareImage": "assets/products/durahim-gel.png"
+    },
+    {
+      "slug": "product-durahim-30",
+      "name": "Durahim 30",
+      "image": "assets/products/durahim-30_nobg-2.png",
+      "logo": "assets/products/durahim-30.png",
+      "tags": [
+        {
+          "label": "Sexology",
+          "color": "purple"
+        }
+      ],
+      "subtitle": "Premature Ejaculation Therapy (30 mg)",
+      "cardText": "Premature Ejaculation Therapy (30 mg) · 1*10 Tablets/Strip",
+      "description": "DURAHIM 30 / 60 contains Dapoxetine Hydrochloride IP (30 mg and 60 mg), the gold standard and only SSRI specifically approved and specialized for Premature Ejaculation (PE). Unlike off-label, long-acting antidepressants, it acts as an on-demand, fast-acting oral treatment. Taken 1–2 hours before sexual activity, it regulates central ejaculatory control mechanisms, significantly extending intravaginal latency time, enhancing control, and reducing sexual distress, offering a comprehensive, targeted systemic therapy for managing PE.",
+      "composition": "Dapoxetine Hydrochloride IP 30 mg",
+      "packaging": "1*10 Tablets/Strip",
+      "usage": "Management of Premature Ejaculation.",
+      "dosage": "As directed by your healthcare professional.",
+      "sideEffects": "Generally well tolerated when taken as prescribed. Consult your physician if any unwanted effects occur.",
+      "metaDescription": "Durahim 30 — men's sexual wellness product by Himeros Pharma.",
+      "shareImage": "assets/products/durahim-30.png"
+    },
+    {
+      "slug": "product-durahim-60",
+      "name": "Durahim 60",
+      "image": "assets/products/durahim_nobg.png",
+      "logo": "assets/products/durahim-60.png",
+      "tags": [
+        {
+          "label": "Sexology",
+          "color": "purple"
+        }
+      ],
+      "subtitle": "Premature Ejaculation Therapy (60 mg)",
+      "cardText": "Premature Ejaculation Therapy (60 mg) · 1*10 Tablets/Strip",
+      "description": "DURAHIM 30 / 60 contains Dapoxetine Hydrochloride IP (30 mg and 60 mg), the gold standard and only SSRI specifically approved and specialized for Premature Ejaculation (PE). Unlike off-label, long-acting antidepressants, it acts as an on-demand, fast-acting oral treatment. Taken 1–2 hours before sexual activity, it regulates central ejaculatory control mechanisms, significantly extending intravaginal latency time, enhancing control, and reducing sexual distress, offering a comprehensive, targeted systemic therapy for managing PE.",
+      "composition": "Dapoxetine Hydrochloride IP 60 mg",
+      "packaging": "1*10 Tablets/Strip",
+      "usage": "Management of Premature Ejaculation.",
+      "dosage": "As directed by your healthcare professional.",
+      "sideEffects": "Generally well tolerated when taken as prescribed. Consult your physician if any unwanted effects occur.",
+      "metaDescription": "Durahim 60 — men's sexual wellness product by Himeros Pharma.",
+      "shareImage": "assets/products/durahim-60.png"
+    },
+    {
+      "slug": "product-librt-tablet",
+      "name": "Librt Tablet",
+      "image": "assets/products/librt-tablet.jpg",
+      "logo": "assets/products/librt-capsule.png",
+      "tags": [
+        {
+          "label": "Sexology",
+          "color": "purple"
+        },
+        {
+          "label": "Gynecology",
+          "color": "pink"
+        }
+      ],
+      "subtitle": "Hypoactive Sexual Desire Support",
+      "cardText": "Hypoactive Sexual Desire Support · 1*10 Tablets/Strip",
+      "description": "LIBRT Tablet is a nutritional support formulation designed to support female sexual wellness, particularly in women experiencing reduced sexual desire and diminished sexual responsiveness. Its combination supports nitric oxide production, healthy genital blood flow, sexual sensitivity, energy, and libido. L-Arginine supports nitric oxide-mediated vasodilation and circulation to genital tissues, while Horny Goat Weed provides botanical support for vascular function and sexual vitality. Maca Extract further supports sexual desire, energy, and overall vitality. Together, these ingredients provide comprehensive support for healthy blood flow, sensitivity, sexual desire, and overall intimate wellness, helping promote confidence and a more satisfying sexual experience.",
+      "composition": "L-Arginine, Horny Goat Weed Extract & Maca Extract",
+      "packaging": "1*10 Tablets/Strip",
+      "usage": "Management of Hypoactive Sexual Desire Disorder in male.",
+      "dosage": "As directed by your healthcare professional.",
+      "sideEffects": "Generally well tolerated when taken as prescribed. Consult your physician if any unwanted effects occur.",
+      "metaDescription": "Librt Tablet — libido support by Himeros Pharma."
+    },
+    {
+      "slug": "product-librt-pro",
+      "name": "Librt Pro",
+      "image": "assets/products/librt-pro_nobg-2.png",
+      "logo": "assets/products/librt-pro.png",
+      "tags": [
+        {
+          "label": "Sexology",
+          "color": "purple"
+        },
+        {
+          "label": "Gynecology",
+          "color": "pink"
+        }
+      ],
+      "subtitle": "Advanced Female Sexual Wellness",
+      "cardText": "Advanced Female Sexual Wellness · One sachet",
+      "description": "LIBRT Pro is a concentrated sachet-based nutritional formulation designed to support female sexual wellness, particularly in women experiencing reduced sexual desire and diminished sexual responsiveness. It provides targeted and synergistic support for nitric oxide production, genital blood flow, sexual sensitivity, libido, energy, and vitality. The high L-Arginine content plays a central role in supporting nitric oxide–mediated vasodilation and enhanced circulation to genital tissues, helping improve physiological arousal response. Horny Goat Weed further supports vascular function and sexual vitality through its traditional aphrodisiac properties, while Maca Extract contributes to improved sexual desire, stamina, energy, and overall well-being. Together, this advanced sachet formulation offers comprehensive support for healthy blood flow, heightened sensitivity, improved desire, and enhanced sexual performance, helping promote confidence and overall intimate wellness.",
+      "composition": "L-Arginine, Horny Goat Weed Extract & Maca Extract",
+      "packaging": "One sachet of 5 gms",
+      "usage": "Management of Hypoactive sexual arousal disorder in men.",
+      "dosage": "As directed by your healthcare professional.",
+      "sideEffects": "Generally well tolerated when taken as prescribed. Consult your physician if any unwanted effects occur.",
+      "metaDescription": "Librt Pro — libido support supplement by Himeros Pharma.",
+      "shareImage": "assets/products/librt-pro.png"
+    },
+    {
+      "slug": "product-himdriol",
+      "name": "Himdriol",
+      "image": "assets/products/himdriol_nobg-2.png",
+      "logo": "assets/products/himdriol_nobg.png",
+      "tags": [
+        {
+          "label": "Sexology",
+          "color": "purple"
+        }
+      ],
+      "subtitle": "Hypogonadism & Low Libido",
+      "cardText": "Hypogonadism & Low Libido · 1*10 Softgel Capsule /Strip",
+      "description": "HIMDRIOL softgel capsules contain Testosterone Undecanoate 40 mg, an oral testosterone replacement therapy formulated to correct hypogonadism and improve overall sexual function. While primarily targeting testosterone deficiency, it plays a vital role in comprehensive sexual health management. Low testosterone is heavily linked to reduced libido, erectile issues, and secondary ejaculatory dysfunction; by sustaining physiological hormone levels, HIMDRIOL restores sexual desire, improves metabolic and vascular performance, and supports erectile structural health, offering foundational hormonal therapy that complements specific PME treatments.",
+      "composition": "Testosterone Undecanoate Soft Gelatin Capsules",
+      "packaging": "1*10 Softgel Capsule /Strip",
+      "usage": "Management of Primary & Secondary Hypogonadism, Low Libido.",
+      "dosage": "As directed by your healthcare professional.",
+      "sideEffects": "Generally well tolerated when taken as prescribed. Consult your physician if any unwanted effects occur.",
+      "metaDescription": "Himdriol — testosterone undecanoate 40 mg softgel capsules by Himeros Pharma. Use only as directed by your healthcare professional."
+    },
+    {
+      "slug": "product-prokd-45",
+      "name": "Pro KD-45",
+      "image": "assets/products/prokd-45_nobg.png",
+      "logo": "assets/products/prokd-45_nobg-2.png",
+      "tags": [
+        {
+          "label": "Nephrology",
+          "color": "green"
+        }
+      ],
+      "subtitle": "Gut-Kidney Synbiotic Therapy (45 Billion CFU)",
+      "cardText": "Gut-Kidney Synbiotic Therapy (45 Billion CFU) · 1*10 Capsules/Strip",
+      "description": "Pro-KD 45 / 15 features a balanced synbiotic formula combining specific probiotic strains with prebiotic. Specially designed to protect the gut-kidney metabolism, it provides a complete adjuvant therapy for chronic kidney disease and End-Stage Renal Disease (ESRD). By balancing the microbiome, strengthening gut defense, and actively removing systemic nitrogenous wastes through the stools, it dramatically lowers the toxic burden (reducing BUN up to 63% and creatinine up to 43%) to successfully delay progression to ESRD.",
+      "composition": "Streptococcus Thermophilus, Lactobacillus Acidophilus, Bifidobacterium Longum, Bacillus Coagulans, Fructo Oligosaccharides",
+      "packaging": "1*10 Capsules/Strip",
+      "usage": "Management of Gut-Kidney metabolism.",
+      "dosage": "As directed by your healthcare professional.",
+      "sideEffects": "Generally well tolerated when taken as prescribed. Consult your physician if any unwanted effects occur.",
+      "metaDescription": "ProKD 45 — kidney care support by Himeros Pharma."
+    },
+    {
+      "slug": "product-prokd-15",
+      "name": "Pro KD-15",
+      "image": "assets/products/prokd-15_nobg.png",
+      "logo": "assets/products/prodkd-15.png",
+      "tags": [
+        {
+          "label": "Nephrology",
+          "color": "green"
+        }
+      ],
+      "subtitle": "Gut-Kidney Synbiotic Therapy (15 Billion CFU)",
+      "cardText": "Gut-Kidney Synbiotic Therapy (15 Billion CFU) · 1*10 Capsules/Strip",
+      "description": "Pro-KD 45 / 15 features a balanced synbiotic formula combining specific probiotic strains with prebiotic. Specially designed to protect the gut-kidney metabolism, it provides a complete adjuvant therapy for chronic kidney disease and End-Stage Renal Disease (ESRD). By balancing the microbiome, strengthening gut defense, and actively removing systemic nitrogenous wastes through the stools, it dramatically lowers the toxic burden (reducing BUN up to 63% and creatinine up to 43%) to successfully delay progression to ESRD.",
+      "composition": "Streptococcus Thermophilus, Lactobacillus Acidophilus, Bifidobacterium Longum, Bacillus Coagulans, Fructo Oligosaccharides",
+      "packaging": "1*10 Capsules/Strip",
+      "usage": "Management of Gut-Kidney metabolism.",
+      "dosage": "As directed by your healthcare professional.",
+      "sideEffects": "Generally well tolerated when taken as prescribed. Consult your physician if any unwanted effects occur.",
+      "metaDescription": "ProKD 15 — kidney care support by Himeros Pharma."
+    },
+    {
+      "slug": "product-alpha-kd-ds",
+      "name": "Alpha-KD DS",
+      "image": "assets/products/alpha-kd-ds_nobg-2.png",
+      "logo": "assets/products/alpha-kd-ds.png",
+      "logoAlt": "Alpha KD DS",
+      "tags": [
+        {
+          "label": "Nephrology",
+          "color": "green"
+        }
+      ],
+      "subtitle": "Double Strength Chronic Kidney Disease Support",
+      "cardText": "Double Strength Chronic Kidney Disease Support · 1*10 Tablets/Strip",
+      "description": "Alpha-KD / Alpha-KD DS consists of a highly specialized formula of Alpha Ketoanalogues of Amino Acids. Indicated for Chronic Kidney Disease (CKD), it serves as a complete nutritional and metabolic therapy to manage and delay progression to End-Stage Renal Disease (ESRD). When paired with a protein-restricted diet, it preserves essential nutritional status while recycling systemic wastes. By actively reducing the nitrogen load—lowering Blood Urea Nitrogen (BUN), urea, ammonia, creatinine, and harmful acids—it prevents uremic complications, maintains ideal amino acid balance, and effectively delays the initiation of dialysis.",
+      "composition": "Alpha Ketoanalogue of Amino Acid",
+      "packaging": "1*10 Tablets/Strip",
+      "usage": "Management of Chronic Kidney Disease.",
+      "dosage": "As directed by your healthcare professional.",
+      "sideEffects": "Generally well tolerated when taken as prescribed. Consult your physician if any unwanted effects occur.",
+      "metaDescription": "Alpha KD DS — double strength keto analogue for kidney care by Himeros Pharma.",
+      "shareImage": "assets/products/alpha-kd-ds.png"
+    },
+    {
+      "slug": "product-alpha-kd",
+      "name": "Alpha-KD",
+      "image": "assets/products/alpha-kd_nobg-2.png",
+      "logo": "assets/products/alpha-kd.png",
+      "logoAlt": "Alpha KD",
+      "tags": [
+        {
+          "label": "Nephrology",
+          "color": "green"
+        }
+      ],
+      "subtitle": "Chronic Kidney Disease Support",
+      "cardText": "Chronic Kidney Disease Support · 1*10 Tablets/Strip",
+      "description": "Alpha-KD / Alpha-KD DS consists of a highly specialized formula of Alpha Ketoanalogues of Amino Acids. Indicated for Chronic Kidney Disease (CKD), it serves as a complete nutritional and metabolic therapy to manage and delay progression to End-Stage Renal Disease (ESRD). When paired with a protein-restricted diet, it preserves essential nutritional status while recycling systemic wastes. By actively reducing the nitrogen load—lowering Blood Urea Nitrogen (BUN), urea, ammonia, creatinine, and harmful acids—it prevents uremic complications, maintains ideal amino acid balance, and effectively delays the initiation of dialysis.",
+      "composition": "Alpha Ketoanalogue of Amino Acid",
+      "packaging": "1*10 Tablets/Strip",
+      "usage": "Management of Chronic Kidney Disease.",
+      "dosage": "As directed by your healthcare professional.",
+      "sideEffects": "Generally well tolerated when taken as prescribed. Consult your physician if any unwanted effects occur.",
+      "metaDescription": "Alpha KD — keto analogue supplement for kidney care by Himeros Pharma.",
+      "shareImage": "assets/products/alpha-kd.png"
+    },
+    {
+      "slug": "product-himtam-d",
+      "name": "HIMTAM-D",
+      "image": "assets/products/himtam-d_nobg-2.png",
+      "logo": "assets/products/himtam-d.png",
+      "logoAlt": "Himtam D",
+      "tags": [
+        {
+          "label": "Andrology",
+          "color": "brand"
+        }
+      ],
+      "subtitle": "BPH / LUTS Dual Therapy",
+      "cardText": "BPH / LUTS Dual Therapy · 1*15 Capsules/Strip",
+      "description": "HIMTAM-D is a powerful fixed-dose combination capsule pairing Tamsulosin Hydrochloride Prolonged-Release with Dutasteride. Engineered for Benign Prostatic Hyperplasia (BPH), this formulation delivers complete therapy by targeting both the dynamic and structural components of the disease. HIMTAM-D offers rapid, functional relief from urinary blockages by relaxing the bladder neck, and addresses the underlying cause by shrinking the enlarged prostate gland over time. Together, they effectively control BPH progression, minimize the risk of acute urinary retention, and significantly alleviate Lower Urinary Tract Symptoms (LUTS).",
+      "composition": "Tamsulosin Hydrochloride Prolonged-Release & Dutasteride",
+      "packaging": "1*15 Capsules/Strip",
+      "usage": "Management of BPH / LUTS / ED.",
+      "dosage": "As directed by your healthcare professional.",
+      "sideEffects": "Generally well tolerated when taken as prescribed. Consult your physician if any unwanted effects occur.",
+      "metaDescription": "HimTam-D — tamsulosin hydrochloride (prolonged-release) and dutasteride capsules by Himeros Pharma. Use only as directed by your healthcare professional.",
+      "shareImage": "assets/products/himtam-d.png"
+    },
+    {
+      "slug": "product-acytron-forte",
+      "name": "Acytron Forte",
+      "image": "assets/products/acytron-forte_nobg-2.png",
+      "logo": "assets/products/acytron-forte.png",
+      "tags": [
+        {
+          "label": "Nephrology",
+          "color": "green"
+        },
+        {
+          "label": "Kidney Care",
+          "color": "brand"
+        }
+      ],
+      "cardTags": [
+        {
+          "label": "Nephrology",
+          "color": "green"
+        }
+      ],
+      "subtitle": "Nephroprotective Formulation",
+      "cardText": "Nephroprotective Formulation · 1*10 Tablets/Strip",
+      "description": "Acytron-Forte is a comprehensive nephroprotective formula combining N-acetyl L-cysteine (NAC), Taurine, Vitamin B6, and Folic Acid. Indicated for patients managing Dialysis, Albuminuria, and Diabetic Kidney Disease, it provides a complete metabolic therapy to delay progression toward End-Stage Renal Disease (ESRD). By supporting cellular protection and antioxidant balance, the formula reduces urinary albumin excretion, improves insulin sensitivity, enhances microcirculation, and defends critical renal structures against progressive, irreversible oxidative damage.",
+      "composition": "N-acetyl L-cysteine + Taurine + Vitamin B6 (Pyridoxine HCL) + Folic Acid",
+      "packaging": "1*10 Tablets/Strip",
+      "usage": "Management of Dialysis, Albuminuria & Diabetic Kidney Disease.",
+      "dosage": "As directed by your healthcare professional.",
+      "sideEffects": "Generally well tolerated when taken as prescribed. Consult your physician if any unwanted effects occur.",
+      "metaDescription": "Acytron Forte — nephroprotective formulation with NAC, Taurine, Vitamin B6 & Folic Acid for dialysis, albuminuria, and diabetic kidney disease management."
+    },
+    {
+      "slug": "product-acytron-kd",
+      "name": "Acytron KD",
+      "image": "assets/products/acytron-kd_nobg-2.png",
+      "logo": "assets/products/acytron-kd.png",
+      "tags": [
+        {
+          "label": "Nephrology",
+          "color": "green"
+        }
+      ],
+      "subtitle": "CKD Progression Therapy",
+      "cardText": "CKD Progression Therapy · 1*1*10 Tablets/Strip",
+      "description": "Acytron-KD features an advanced dual-active formula combining N-acetyl L-cysteine (NAC) and Taurine, delivered via specialized Tablet-in-Tablet Technology. Formulated to slow down Chronic Kidney Disease (CKD) progression, it provides a complete therapeutic approach to delay the onset of End-Stage Renal Disease (ESRD). The synergistic formulation targets the root drivers of renal decline by drastically mitigating oxidative stress, preserving vulnerable renal microvasculature, suppressing critical inflammatory mediators, and maintaining stable serum creatinine and eGFR levels to optimize remaining kidney function.",
+      "composition": "N-acetyl L-cysteine + Taurine",
+      "packaging": "1*1*10 Tablets/Strip",
+      "usage": "Management of Chronic Kidney Disease Progression.",
+      "dosage": "As directed by your healthcare professional.",
+      "sideEffects": "Generally well tolerated when taken as prescribed. Consult your physician if any unwanted effects occur.",
+      "metaDescription": "Acytron KD — kidney care support by Himeros Pharma.",
+      "shareImage": "assets/products/acytron-kd.png"
+    },
+    {
+      "slug": "product-stoxlate",
+      "name": "Stoxlate",
+      "image": "assets/products/stoxlate_nobg.png",
+      "logo": "assets/products/stoxlate.png",
+      "tags": [
+        {
+          "label": "Nephrology",
+          "color": "green"
+        }
+      ],
+      "subtitle": "Kidney Stones Management",
+      "cardText": "Kidney Stones Management · 1*10 Capsules/Strip",
+      "description": "STOXLATE is a specialized probiotic capsule containing 5 Billion CFUs of Oxalobacter formigenesis, Lactobacillus acidophilus, Bifidobacterium lactis, and Bacillus coagulans. While formulated specifically to reduce the formation of oxalate stones. Since up to 50% of urinary oxalate originates from intestinal absorption, hyperoxaluria represents a major driver of renal calcification and nephron loss. By degrading dietary oxalate within the gut, STOXLATE prevents systemic absorption, reducing the risk of crystalline nephropathy and secondary renal deterioration.",
+      "composition": "Oxalobacter Formingenesis + Lactobacillus Acidophilus + Bifidobacterium Lactis + Bacillus Coagulans",
+      "packaging": "1*10 Capsules/Strip",
+      "usage": "Management of Kidney Stones.",
+      "dosage": "As directed by your healthcare professional.",
+      "sideEffects": "Generally well tolerated when taken as prescribed. Consult your physician if any unwanted effects occur.",
+      "metaDescription": "Stoxlate — health supplement by Himeros Pharma.",
+      "shareImage": "assets/products/stoxlate.png"
+    },
+    {
+      "slug": "product-rekover",
+      "name": "Rekover",
+      "image": "assets/products/rekover_nobg.png",
+      "logo": "assets/products/rekover.png",
+      "tags": [
+        {
+          "label": "Nephrology",
+          "color": "green"
+        }
+      ],
+      "subtitle": "Antioxidant & Multivitamin Supplement",
+      "cardText": "Antioxidant & Multivitamin Supplement · 1*10 Tablets/Strip",
+      "description": "Rekover Tablets is a comprehensive nephro-nutraceutical formulation combining Antioxidants, Lycopene, Essential Amino Acids, Veg DHA, Alpha Lipoic Acid, Methylcobalamin, Multivitamins, and Multiminerals. Specifically designed to support patients with chronic renal impairment, oxidative stress, and nutritional deficiencies, Rekover aids in cellular repair, mitigates oxidative damage, and maintains essential micronutrient balance.",
+      "composition": "Antioxidants, Lycopene, Essential Amino Acids, DHA (Veg), Alpha Lipoic Acid, Methylcobalamin, Multivitamins & Multiminerals",
+      "packaging": "1*10 Tablets/Strip",
+      "usage": "Management of Nutritional Support in Kidney Health & Recovery.",
+      "dosage": "As directed by your healthcare professional.",
+      "sideEffects": "Generally well tolerated when taken as prescribed. Consult your physician if any unwanted effects occur.",
+      "metaDescription": "Rekover — recovery support supplement by Himeros Pharma.",
+      "shareImage": "assets/products/rekover.png"
+    },
+    {
+      "slug": "product-curepcos",
+      "name": "CurePCOS-M",
+      "image": "assets/products/curepcos_nobg.png",
+      "logo": "assets/products/curepcos.png",
+      "tags": [
+        {
+          "label": "IVF / Gynecology",
+          "color": "pink"
+        }
+      ],
+      "subtitle": "PCOS Induced Infertility Support",
+      "cardText": "PCOS Induced Infertility Support · 1*10 Tablets/Strip",
+      "description": "CurePcos M features a comprehensive combination of Myo-Inositol, D-Chiro-Inositol, Metformin Hydrochloride, L-Methylfolate, Calcium, and Mecobalamin. Specifically engineered for PCOS-induced infertility, it acts as a complete, multi-targeted therapy. The formula corrects the core pathophysiological drivers of the disorder by simultaneously reversing insulin resistance, lowering fasting insulin levels, and balancing hormonal disruption. By improving oocyte quality, regulating ovulation rates, restoring menstrual regularity, and controlling damaging homocysteine levels, it systematically optimizes the metabolic and uterine environment to enhance conception success.",
+      "composition": "Myo-Inositol BP + D-Chiro-Inositol + Metformin Hydrochloride IP + L-Methylfolate Calcium + Mecobalmin IP",
+      "packaging": "1*10 Tablets/Strip",
+      "usage": "Management of PCOS induced Infertility.",
+      "dosage": "As directed by your healthcare professional.",
+      "sideEffects": "Generally well tolerated when taken as prescribed. Consult your physician if any unwanted effects occur.",
+      "metaDescription": "CurePCOS-M — metformin hydrochloride, inositols, L-methylfolate and mecobalamin tablets by Himeros Pharma. Use only as directed by your healthcare professional.",
+      "shareImage": "assets/products/curepcos.png"
+    },
+    {
+      "slug": "product-foliguard",
+      "name": "Foliguard",
+      "image": "assets/products/foliguard_nobg-2.png",
+      "logo": "assets/products/foliguard_nobg.png",
+      "tags": [
+        {
+          "label": "IVF / Gynecology",
+          "color": "pink"
+        }
+      ],
+      "subtitle": "Fertility Support Formulation",
+      "cardText": "Fertility Support Formulation · 1*10 Tablets",
+      "description": "Foliguard is a scientifically balanced fertility-support formulation designed to address metabolic, hormonal, oxidative, and reproductive disturbances commonly associated with female infertility and PCOS-related complications. CurePCOS helps improve insulin sensitivity and ovarian function, supports DNA synthesis and ovulatory health. It also acts as a antioxidant and endocrine support, helping improve oocyte quality, hormonal balance, follicular development, and reproductive wellness. Together, the formulation offers comprehensive support for ovulation, fertility potential, metabolic regulation, and healthy reproductive function.",
+      "composition": "Myo-Inositol + D-Chiro-Inositol + L-Methylfolate + Calcium + Vitamin D3 + Melatonin with Zinc & Selenium",
+      "packaging": "1*10 Tablets",
+      "usage": "Management of PCOS complication.",
+      "dosage": "As directed by your healthcare professional.",
+      "sideEffects": "Generally well tolerated when taken as prescribed. Consult your physician if any unwanted effects occur.",
+      "metaDescription": "FoliGuard — hair and follicle support by Himeros Pharma."
+    },
+    {
+      "slug": "product-embry-s",
+      "name": "Embryoshield",
+      "image": "assets/products/embry-s_nobg.png",
+      "logo": "assets/products/embryoshield_nobg.png",
+      "tags": [
+        {
+          "label": "IVF / Gynecology",
+          "color": "pink"
+        }
+      ],
+      "subtitle": "Maternal Nutrition & Vascular Support",
+      "cardText": "Maternal Nutrition & Vascular Support · One sachet",
+      "description": "Embryoshield is a scientifically designed maternal nutrition and vascular support formulation developed to support placental health, fetal growth, and healthy pregnancy outcomes in conditions such as IUGR, pre-eclampsia, and risk of premature birth. It enhances nitric oxide-mediated placental blood flow and nutrient delivery, it supports protein synthesis, fetal tissue development, and placental growth. Together, the formulation provides comprehensive support for uteroplacental circulation, fetal nourishment, angiogenesis, and healthy intrauterine development, helping improve fetal growth parameters and maternal-fetal wellness during high-risk pregnancies.",
+      "composition": "L-Arginine & Leucine",
+      "packaging": "One sachet",
+      "usage": "Management of Placental Health, IUGR, Premature Birth, Pre-Eclampsia.",
+      "dosage": "As directed by your healthcare professional.",
+      "sideEffects": "Generally well tolerated when taken as prescribed. Consult your physician if any unwanted effects occur.",
+      "metaDescription": "Embry-S — IVF and fertility support by Himeros Pharma."
+    }
+  ],
+  "home": [
+    {
+      "slug": "product-himract-pro",
+      "tint": "brand",
+      "badge": "Andrology",
+      "badgeColor": "brand"
+    },
+    {
+      "slug": "product-himract-gold",
+      "tint": "yellow",
+      "badge": "Sexology",
+      "badgeColor": "purple"
+    },
+    {
+      "slug": "product-himract-capsule",
+      "tint": "blue",
+      "badge": "Andrology",
+      "badgeColor": "brand",
+      "text": "Male Sexual Vitality & Performance"
+    },
+    {
+      "slug": "product-androwin",
+      "tint": "pink",
+      "badge": "IVF / Andrology",
+      "badgeColor": "pink"
+    }
+  ]
+}

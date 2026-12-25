@@ -9,6 +9,9 @@
 //
 // Submissions made locally go into the SAME store as production, so they
 // appear on the live dashboard too.
+//
+// The admin panel (http://localhost:3000/admin) needs ADMIN_PASSWORD in
+// .env.local. Here it edits the files in this folder; see docs/ADMIN_PANEL.md
 
 const http = require('http');
 const fs = require('fs');
@@ -27,6 +30,7 @@ if (fs.existsSync(envFile)) {
 
 const PORT = process.env.PORT || 3000;
 const ROOT = __dirname;
+process.env.CMS_LOCAL_DIR = ROOT; // admin panel: save to this folder, not to GitHub
 
 const MIME = {
   '.html': 'text/html; charset=utf-8', '.css': 'text/css', '.js': 'text/javascript',
@@ -45,15 +49,21 @@ function json(res, status, obj) {
 // Runs the real Vercel functions from api/, giving them the same req/res helpers.
 const API = {
   '/api/submit': require('./api/submit'),
-  '/api/submissions': require('./api/submissions')
+  '/api/submissions': require('./api/submissions'),
+  '/api/admin': require('./api/admin')
 };
 
 async function handleApi(req, res, url) {
   const handler = API[url.pathname];
   if (!handler) return false;
-  let body = '';
-  for await (const chunk of req) body += chunk;
-  try { req.body = JSON.parse(body || '{}'); } catch { req.body = undefined; }
+  // The local admin password may be short, so other devices on the network can't use the panel.
+  if (url.pathname === '/api/admin' && !/^(::1|(::ffff:)?127\.)/.test(req.socket.remoteAddress)) {
+    json(res, 403, { ok: false, error: 'The local admin panel only opens on this computer.' });
+    return true;
+  }
+  const chunks = [];
+  for await (const chunk of req) chunks.push(chunk);
+  try { req.body = JSON.parse(Buffer.concat(chunks).toString('utf8') || '{}'); } catch { req.body = undefined; }
   req.query = Object.fromEntries(url.searchParams);
   res.status = (code) => { res.statusCode = code; return res; };
   res.json = (obj) => { res.setHeader('Content-Type', 'application/json'); res.end(JSON.stringify(obj)); };
@@ -63,6 +73,7 @@ async function handleApi(req, res, url) {
 
 function serveStatic(res, url) {
   let p = decodeURIComponent(url.pathname);
+  if (p === '/admin') p = '/admin/';
   if (p.endsWith('/')) p += 'index.html';
   // .env.local holds live tokens: never serve dotfiles
   if (p.split(/[\\/]/).some((part) => part.startsWith('.'))) { res.writeHead(403); return res.end('Forbidden'); }
@@ -87,6 +98,7 @@ server.listen(PORT, () => {
   const hasPass = !!process.env.DASHBOARD_PASSWORD;
   console.log(`Site:        http://localhost:${PORT}`);
   console.log(`Dashboard:   http://localhost:${PORT}/dashboard.html`);
+  console.log(`Admin panel: http://localhost:${PORT}/admin${process.env.ADMIN_PASSWORD ? '' : '  (add ADMIN_PASSWORD to .env.local)'}`);
   console.log(`Blob token:  ${hasToken ? 'found' : 'MISSING — add PRIVATE_BLOB_READ_WRITE_TOKEN to .env.local'}`);
   console.log(`Password:    ${hasPass ? 'found' : 'MISSING — add DASHBOARD_PASSWORD to .env.local'}`);
 });

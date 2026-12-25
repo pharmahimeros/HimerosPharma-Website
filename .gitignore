@@ -8,4 +8,7 @@ Thumbs.db
 .claude/
 
 .vercel
+
+# images waiting to be saved from the local admin panel
+.cms-uploads/
 .env*
